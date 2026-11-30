@@ -7,5 +7,8 @@ jobs:
     uses: "benniemosher-dev/.github/.github/workflows/ci-terraform.yml@85058563a656a5e7f5e2147e593ec6a58aba85f3" # v1.2.7
     with:
       enable-cost: false
+      # The oldest version required_version allows, and the newest release.
+      # Renovate bumps the last entry.
+      terraform-versions: '["1.16.5", "1.17.2"]'
     secrets:
       INFRACOST_API_KEY: ${{ secrets.INFRACOST_API_KEY }}
