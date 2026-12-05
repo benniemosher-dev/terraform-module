@@ -9,6 +9,6 @@ jobs:
       enable-cost: false
       # The oldest version required_version allows, and the newest release.
       # Renovate bumps the last entry.
-      terraform-versions: '["1.16.5", "1.17.2"]'
+      terraform-versions: '["1.16.5", "1.17.3"]'
     secrets:
       INFRACOST_API_KEY: ${{ secrets.INFRACOST_API_KEY }}
